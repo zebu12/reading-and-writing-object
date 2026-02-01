@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/reading-and-writing-object.iml" filepath="$PROJECT_DIR$/reading-and-writing-object.iml" />
+      <module fileurl="file://$PROJECT_DIR$/VideoSettingsApp.iml" filepath="$PROJECT_DIR$/VideoSettingsApp.iml" />
     </modules>
   </component>
 </project>
